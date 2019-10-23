@@ -2,6 +2,7 @@
 The repo contains one Visual Studio solution with one C# class library project.  The class library contains two folders, one with models and one with corresponding fluent API configurations for each model.  The goal of the project is to demonstrate how sperate model configuration from model classes.  Not all database platforms, such as Oracle and MySQL, support all of annotations and navigation properties that might be encountered for a specific project.  Certain database object configurations do not have an accompanying annotations as well, such as column default values or column constraints.
 ## Tools and frameworks
 Visual Studio 2017 Version 15.9.16
+
 Microsoft .NET Framework Version 4.8.03572
 
 Nuget Packages
@@ -9,5 +10,11 @@ Nuget Packages
 * Microsoft.EntityFrameworkCore.SqlServer 2.2.4
 * Microsoft.EntityFrameworkCore.Design 2.2.4
 * Microsoft.EntityFrameworkCore.Tools 2.2.4
+
+Microsoft SQL Server 2017 - SQL Server versions 2012 and higher are supported including the community versions.  Microsoft Azure SQL Database is also supported
+
+## Setup and usage
+After cloning the project, you will need a connection to an appropriate version of SQL Server or Azure SQL Database instance.  Create and empty database with any name you like.
+
 
 
